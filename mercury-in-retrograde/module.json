@@ -1,0 +1,13 @@
+{
+  "id": "mercury-in-retrograde",
+  "title": "Mercury in Retrograde",
+  "description": "Half rolls round down when Mercury is in retrograde, and up when it isn't.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "11",
+    "verified": "13"
+  },
+  "authors": [{ "name": "You" }],
+  "esmodules": ["scripts/mercury-in-retrograde.js"]
+}
+
